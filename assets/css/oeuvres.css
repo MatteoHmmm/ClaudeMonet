@@ -1,0 +1,77 @@
+#oeuvres {
+    padding: 45px 20px 60px 20px; 
+    text-align: center;
+}
+
+#oeuvres h2 {
+    font-family: var(--font-title, 'Playfair Display', serif);
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: var(--color-text, #333);
+}
+
+/* Grid pour disposer les œuvres côte à côte */
+.oeuvres-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    justify-items: center;
+    align-items: start;
+}
+
+
+.oeuvre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Image – taille différente pour les 2ème et 3ème œuvres */
+.oeuvre img {
+    width: 100%;
+    max-width: 300px; /* première image par défaut */
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+    margin-bottom: 15px;
+}
+
+.oeuvres-grid .oeuvre:nth-child(2) img,
+.oeuvres-grid .oeuvre:nth-child(3) img {
+    max-width: 260px; /* images de droite plus petites */
+}
+
+.oeuvre img:hover {
+    transform: scale(1.02);
+}
+
+.oeuvre h3 {
+    font-family: var(--font-title, 'Playfair Display', serif);
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+    color: var(--color-text, #333);
+}
+
+.oeuvre p {
+    max-width: 300px;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: var(--color-text, #555);
+    padding: 0 5px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 900px) {
+    .oeuvre img {
+        max-width: 250px; /* toutes les images plus petites */
+    }
+    .oeuvre h3 { font-size: 1.25rem; }
+    .oeuvre p { max-width: 280px; font-size: 0.9rem; }
+}
+
+@media (max-width: 600px) {
+    .oeuvre img { max-width: 90%; }
+    .oeuvre h3 { font-size: 1.1rem; }
+    .oeuvre p { max-width: 90%; font-size: 0.85rem; }
+}

@@ -1,0 +1,63 @@
+#biographie {
+    padding: 60px 20px 20px 20px;
+    background: var(--color-bg, #fafafa);
+    text-align: center;
+}
+
+#biographie h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: var(--color-text, #333);
+}
+
+.bio-sections-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* grille responsive */
+    gap: 20px 30px;
+    justify-items: center;
+    align-items: start;
+}
+
+
+.bio-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 220px;         
+}
+
+
+.bio-text h3 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.bio-text p {
+    font-size: 0.75rem;
+    line-height: 1.2;
+    text-align: justify;
+    margin-bottom: 5px;
+}
+
+
+.bio-image img {
+    width: 100%;
+    max-width: 150px;         
+    height: auto;
+    border-radius: 8px;
+    margin-top: 8px;          
+}
+
+@media (max-width: 900px) {
+    .bio-section { max-width: 180px; }
+    .bio-text h3 { font-size: 1rem; }
+    .bio-text p { font-size: 0.7rem; line-height: 1.15; }
+    .bio-image img { max-width: 120px; }
+}
+
+@media (max-width: 600px) {
+    .bio-section { max-width: 150px; }
+    .bio-text h3 { font-size: 0.95rem; }
+    .bio-text p { font-size: 0.65rem; line-height: 1.1; }
+    .bio-image img { max-width: 100px; }
+}

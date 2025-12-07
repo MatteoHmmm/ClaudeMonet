@@ -1,0 +1,26 @@
+@media (max-width: 900px) {
+
+    nav ul {
+        gap: 20px;
+    }
+
+    #galerie .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .oeuvres-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 600px) {
+
+    #galerie .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #contact form {
+        width: 100%;
+    }
+}

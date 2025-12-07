@@ -1,0 +1,40 @@
+#histoire {
+    padding: 80px 20px 20px 20px; 
+    background: #f9f5f0;
+    text-align: center;
+}
+
+#histoire h2 {
+    font-size: 2rem;
+    margin-bottom: 40px; 
+    color: #333;
+}
+
+.histoire-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+
+.histoire-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 300px;
+    text-align: left;
+}
+
+.histoire-item h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.histoire-item p {
+    font-size: 0.8rem;
+    line-height: 1.25;
+    text-align: justify;
+    color: #555;
+}
